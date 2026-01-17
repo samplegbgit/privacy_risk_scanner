@@ -1,0 +1,1 @@
+A Python GUI-based Data Privacy Risk Scanner that detects sensitive information such as emails, phone numbers, API keys, and credit card patterns in text files using regex-based analysis.
